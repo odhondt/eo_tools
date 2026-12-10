@@ -16,6 +16,8 @@ The toolbox is designed with efficiency in mind. Its compact codebase facilitate
 
 Available through conda-forge, EO-Tools is easy to install and integrate into existing Python environments. Its lightweight architecture and independence from external SAR processing engines facilitate deployment across local workstations, servers and cloud platforms.
 
+EO-Tools is fully open source under the MIT license, allowing unrestricted use in both research and commercial applications. It is designed to serve as a reusable foundation for custom SAR processing pipelines, without licensing fees or restrictions on deployment and integration.
+
 Complementary support for DEMs and Sentinel-2 imagery facilitates the integration of SAR-derived information with other geospatial data.
 
 ## Examples
