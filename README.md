@@ -2,11 +2,19 @@
     <img src="https://raw.githubusercontent.com/odhondt/eo_tools/main/data/eo-tools.svg" width="300">
 </p>
 
-# A python Earth Observation toolbox
+# **From complex SAR data to geospatial information**
 
 [![Conda Version](https://img.shields.io/conda/vn/conda-forge/eo-tools.svg)](https://anaconda.org/conda-forge/eo-tools) [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/eo_tools.svg)](https://anaconda.org/conda-forge/eo_tools)
 
-EO-Tools is a pure python toolbox that is currently able to search, download and process Sentinel-1 InSAR pairs, geocode and apply terrain correction to Sentinel-1 SLC products, download and mosaic Sentinel-2 tiles and download various publicly available DEM (Digital Elevation Models). The S1 processor can compute phase, amplitude and coherence in the SAR geometry and reproject them in a geographic coordinate system. Example notebooks demonstrating the different features are located in the notebooks-cf folder of the github repository.
+EO-Tools is an open-source Python toolbox designed to facilitate the exploitation of complex SAR data in geospatial applications, with a primary focus on Sentinel-1 TOPS SLC products.
+
+It provides reusable processing components for extracting amplitude, interferometric phase, coherence and polarimetric information, as well as geocoding these quantities into a common geographic framework.
+
+Its native Python implementation allows engineers and EO practitioners to integrate their own algorithms at different stages of the processing chain and develop custom processing pipelines within the scientific Python ecosystem.
+
+The toolbox is designed with efficiency in mind. Its compact codebase facilitates understanding, maintenance and adaptation, while support for partial Sentinel-1 products enables processing to be restricted to areas of interest, reducing data transfer, storage and computational requirements.
+
+Complementary support for DEMs and Sentinel-2 imagery facilitates the integration of SAR-derived information with other geospatial data.
 
 ## Examples
 
