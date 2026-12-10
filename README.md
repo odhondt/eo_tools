@@ -14,6 +14,8 @@ Its native Python implementation allows engineers and EO practitioners to integr
 
 The toolbox is designed with efficiency in mind. Its compact codebase facilitates understanding, maintenance and adaptation, while support for partial Sentinel-1 products enables processing to be restricted to areas of interest, reducing data transfer, storage and computational requirements.
 
+Available through conda-forge, EO-Tools is easy to install and integrate into existing Python environments. Its lightweight architecture and independence from external SAR processing engines facilitate deployment across local workstations, servers and cloud platforms.
+
 Complementary support for DEMs and Sentinel-2 imagery facilitates the integration of SAR-derived information with other geospatial data.
 
 ## Examples
