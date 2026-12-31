@@ -22,6 +22,13 @@ Complementary support for DEMs and Sentinel-2 imagery facilitates the integratio
 
 ## Examples
 
+**Custom temporal visualization over Erta Ale.** This Sentinel-1 RGB composite
+shows which of five consecutive 12-day pairs had the strongest decorrelation at
+each pixel. Follow the [burst stack tutorial](notebooks/s1-stack-core-demo.ipynb)
+to reproduce the workflow from partial-product download through geocoding.
+
+[![Geocoded Erta Ale composite with colors showing the date pair of peak decorrelation.](data/Erta-Ale-Temp-Decorr.png)](data/Erta-Ale-Temp-Decorr.png)
+
 Here are examples of EO-Tools outputs showing a Sentinel-1 dual-polarization amplitude color composite,  interferometric phase, coherence and single-polarization amplitude over Erta Ale,
 <p float="left">
     <a href="https://raw.githubusercontent.com/odhondt/eo_tools/main/data/dualpol_erta_ale.png" target="_blank">
