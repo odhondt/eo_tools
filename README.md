@@ -22,10 +22,12 @@ Complementary support for DEMs and Sentinel-2 imagery facilitates the integratio
 
 ## Examples
 
-**Custom temporal visualization over Erta Ale.** This Sentinel-1 RGB composite
-shows which of five consecutive 12-day pairs had the strongest decorrelation at
-each pixel. Follow the [burst stack tutorial](notebooks/s1-stack-core-demo.ipynb)
-to reproduce the workflow from partial-product download through geocoding.
+**New: Custom temporal visualization over Erta Ale.** This example uses
+EO-Tools' core functions to build a custom Sentinel-1 burst-stack workflow.
+The RGB composite shows which of five consecutive 12-day pairs had the
+strongest decorrelation at each pixel. Follow the
+[burst stack tutorial](notebooks/s1-stack-core-demo.ipynb) to reproduce the
+workflow from partial-product download through geocoding.
 
 [![Geocoded Erta Ale composite with colors showing the date pair of peak decorrelation.](data/Erta-Ale-Temp-Decorr.png)](data/Erta-Ale-Temp-Decorr.png)
 
